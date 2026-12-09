@@ -1,20 +1,20 @@
 {
-  "name": "pyvat",
-  "package": "pyvat",
-  "version": "1.0.0",
-  "title": "مكتبة pyvat — مكتبة pyvat للغة APL للغة APL",
-  "description": "مكتبة pyvat للغة APL. كلمات عربية للغة APL تلف حزمة pyvat.",
-  "entry": "pyvat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvat"
+ "name": "pyvat",
+ "package": "pyvat",
+ "version": "1.0.0",
+ "title": "مكتبة pyvat للغة APL",
+ "description": "مكتبة pyvat للغة APL. كلمات عربية للغة APL تلف حزمة pyvat.",
+ "entry": "pyvat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvat"
 }
