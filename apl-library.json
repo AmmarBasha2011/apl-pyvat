@@ -3,7 +3,7 @@
  "package": "pyvat",
  "version": "1.0.0",
  "title": "مكتبة pyvat للغة APL",
- "description": "مكتبة pyvat للغة APL. كلمات عربية للغة APL تلف حزمة pyvat.",
+ "description": "حساب ضريبة القيمة المضافة والتحقق منها بأسماء عربية: الأرقام والأسعار.",
  "entry": "pyvat_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
